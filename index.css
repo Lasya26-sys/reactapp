@@ -1,0 +1,50 @@
+* {
+  color: black;
+}
+.reciepecontainer {
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  height: 300px;
+  border: 1px solid black;
+  margin: 20px auto;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(252, 182, 159, 0.3);
+ overflow: hidden;
+ 
+ font-family: Georgia, 'Times New Roman', Times, serif;
+
+  width: 500px;
+
+  padding: 20px;
+}
+.heading {
+  background-color: orangered;
+
+  text-align: center;
+}
+.foot {
+  text-align: center;
+}
+.parent {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.main {
+  text-align: center;
+  color: white;
+  font-size: xx-large;
+  background-color: black;
+  height: 100px;
+  font-weight: 80px;
+}
+.image{
+  height: 100px;
+  width: 100px;
+}
+.sect{
+  display: flex;
+ justify-content: space-between;
+}
